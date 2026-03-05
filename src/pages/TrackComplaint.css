@@ -1,0 +1,116 @@
+/* pages/TrackComplaint.css */
+
+.track-search-row {
+  display: flex;
+  gap: 10px;
+}
+.track-search-row input { flex: 1; }
+
+/* ── Result ── */
+.track-result {
+  margin-top: 28px;
+  animation: fadeUp 0.35s ease;
+}
+
+.track-status-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.track-complaint-id {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.track-department {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 14px;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-badge-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* ── Detail grid ── */
+.track-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.track-item {
+  padding: 16px;
+  background: var(--surface-2);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+}
+
+.track-item-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.track-item-value {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.track-item-full { grid-column: 1 / -1; }
+
+/* ── Actions ── */
+.track-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+/* ── Demo hint ── */
+.track-demo-hint {
+  text-align: center;
+  margin-top: 28px;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.track-demo-link {
+  cursor: pointer;
+  color: var(--primary);
+}
+.track-demo-link:hover { text-decoration: underline; }
+
+/* ── Responsive ── */
+@media (max-width: 500px) {
+  .track-grid { grid-template-columns: 1fr; }
+  .track-item-full { grid-column: 1; }
+}
