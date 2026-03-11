@@ -1,21 +1,17 @@
 {
-  "name": "ps-crm-citizen-portal",
+  "name": "database-service",
   "version": "1.0.0",
-  "description": "PS-CRM Citizen Interface — Public Service Complaint Management System",
-  "type": "module",
+  "main": "src/server.js",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview",
-    "lint": "eslint src --ext .js,.jsx"
+    "start": "node src/server.js",
+    "dev": "\"C:\\Program Files\\nodejs\\node.exe\" src/server.js"
   },
   "dependencies": {
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
-  },
-  "devDependencies": {
-    "@vitejs/plugin-react": "^4.3.1",
-    "eslint": "^9.0.0",
-    "vite": "^5.4.0"
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.11.3"
   }
 }
