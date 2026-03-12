@@ -1,0 +1,52 @@
+/* components/ui/LocationPicker.css */
+
+.location-picker { display: flex; flex-direction: column; gap: 8px; }
+
+.location-tabs {
+  display: flex;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.location-tab {
+  flex: 1;
+  padding: 9px 14px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  font-family: var(--font-body);
+  background: transparent;
+  color: var(--text-muted);
+  transition: all 0.15s;
+}
+.location-tab.active        { background: var(--primary); color: white; }
+.location-tab:not(.active):hover { background: var(--surface-2); }
+
+.gps-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: var(--surface-2);
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border);
+  font-size: 13px;
+}
+
+.gps-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+@keyframes pulse { 0%,100% { opacity:1; } 50% { opacity: 0.4; } }
+
+.gps-dot.detecting { background: var(--warning); animation: pulse 1s ease infinite; }
+.gps-dot.found     { background: var(--secondary); }
+.gps-dot.error     { background: var(--error); }
+
+.gps-status-text.detecting { color: var(--warning); font-weight: 500; }
+.gps-status-text.found     { color: var(--secondary); font-weight: 500; }

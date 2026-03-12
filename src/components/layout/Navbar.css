@@ -1,0 +1,117 @@
+/* components/layout/Navbar.css */
+
+.navbar {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: var(--shadow-sm);
+}
+
+.navbar-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+/* ── Brand ── */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  cursor: pointer;
+  flex-shrink: 0;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.navbar-logo {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: var(--font-display);
+  box-shadow: 0 2px 8px rgba(30,136,229,0.35);
+  flex-shrink: 0;
+}
+
+.navbar-title {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+  text-align: left;
+}
+
+.navbar-title span:first-child {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.navbar-title span:last-child {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ── Actions ── */
+.navbar-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.navbar-btn {
+  padding: 7px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1.5px solid transparent;
+  transition: all 0.15s ease;
+  font-family: var(--font-body);
+  white-space: nowrap;
+}
+
+.navbar-btn-outline {
+  border-color: var(--border);
+  background: transparent;
+  color: var(--text-secondary);
+}
+.navbar-btn-outline:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: rgba(30,136,229,0.04);
+}
+
+.navbar-btn-filled {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+.navbar-btn-filled:hover {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+/* ── Responsive ── */
+@media (max-width: 400px) {
+  .navbar-title span:last-child { display: none; }
+  .navbar-btn { padding: 7px 10px; font-size: 12px; }
+}

@@ -1,0 +1,6 @@
+[2026-03-08 20:34:50] ERROR Unhandled error: CORS: origin null not allowed
+[2026-03-08 20:35:46] ERROR Unhandled error: CORS: origin http://127.0.0.1:5500 not allowed
+[2026-03-08 20:37:46] ERROR Unhandled error: CORS: origin http://127.0.0.1:5500 not allowed
+[2026-03-08 20:41:08] INFO  POST /api/complaints — from ::1
+[2026-03-08 20:41:08] INFO  New complaint submission from ::1
+[2026-03-08 20:41:08] INFO  Forwarding complaint to http://localhost:5000/process-complaint

@@ -1,0 +1,19 @@
+/* components/complaint/ComplaintForm.css */
+
+.complaint-form { /* Inherits global form styles from global.css */ }
+
+.desc-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.char-count { margin-left: auto; }
+
+.optional-note {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 400;
+}
